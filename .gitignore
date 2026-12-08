@@ -1,0 +1,8 @@
+Datos/genomas_espana/
+Datos/referencia/
+Datos/*.npy
+Datos/*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
