@@ -2,6 +2,7 @@ Datos/genomas_espana/
 Datos/referencia/
 Datos/*.npy
 Datos/*.csv
+!Datos/ecoli_espana_bvbrc.csv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/

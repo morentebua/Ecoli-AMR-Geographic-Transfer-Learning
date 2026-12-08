@@ -1,0 +1,541 @@
+mlst,genome_id,genome_name,collection_year,isolation_country,host_name,isolation_source,geographic_location,assembly_accession,CIP,CTX,CTZ,CXM,GEN
+MLST.ecoli_achtman_4.1488,562.235875,Escherichia coli ERR2019241,2015.0,Spain,"Cow, Bos taurus",Meat,,,R,R,R,R,
+MLST.ecoli_achtman_4.533,562.235876,Escherichia coli ERR2019243,2015.0,Spain,"Pig, Sus scrofa",Meat,,,R,R,R,R,
+MLST.ecoli_achtman_4.58,562.235877,Escherichia coli ERR2019245,2015.0,Spain,"Pig, Sus scrofa",Meat,,,S,R,R,R,
+MLST.ecoli_achtman_4.48,562.235880,Escherichia coli ERR2019246,2015.0,Spain,"Pig, Sus scrofa",nan,,,S,R,R,R,
+MLST.ecoli_achtman_4.641,562.235879,Escherichia coli ERR2019247,2015.0,Spain,"Cow, Bos taurus",Caecum,,,R,R,R,R,
+MLST.ecoli_achtman_4.-,562.235881,Escherichia coli ERR2019249,2015.0,Spain,"Pig, Sus scrofa",nan,,,S,S,S,R,
+MLST.ecoli_achtman_4.457,562.235878,Escherichia coli ERR2019251,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,R,R,R,R,
+MLST.ecoli_achtman_4.75,562.235882,Escherichia coli ERR2019252,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,S,R,R,R,
+MLST.ecoli_achtman_4.7490,562.235883,Escherichia coli ERR2019255,2015.0,Spain,"Cow, Bos taurus",Caecum,,,S,R,R,R,
+MLST.ecoli_achtman_4.533,562.235884,Escherichia coli ERR2019257,2015.0,Spain,"Cow, Bos taurus",Caecum,,,R,R,R,R,
+MLST.ecoli_achtman_4.167,562.235976,Escherichia coli ERR3393396,2017.0,Spain,"Pig, Sus scrofa",Faeces,,,R,R,R,R,
+MLST.ecoli_achtman_4.10,562.235977,Escherichia coli ERR3393398,2017.0,Spain,"Cow, Bos taurus",Faeces,,,R,R,R,R,
+MLST.ecoli_achtman_4.410,562.235978,Escherichia coli ERR3393401,2017.0,Spain,"Pig, Sus scrofa",nan,,,R,S,S,S,
+MLST.ecoli_achtman_4.410,562.235979,Escherichia coli ERR3393409,2017.0,Spain,"Cow, Bos taurus",Faeces,,,R,R,R,R,
+MLST.ecoli_achtman_4.101,562.235980,Escherichia coli ERR3393410,2017.0,Spain,"Pig, Sus scrofa",Faeces,,,R,S,S,R,
+MLST.ecoli_achtman_4.167,562.235981,Escherichia coli ERR3393411,2017.0,Spain,"Cow, Bos taurus",Faeces,,,R,R,R,R,
+MLST.ecoli_achtman_4.10,562.235792,Escherichia coli ERR5443277,2016.0,Spain,"Bird, Aves",nan,,,S,S,S,S,
+MLST.ecoli_achtman_4.453,562.193203,Escherichia coli 162-20220421,2022.0,Spain,"Human, Homo sapiens",,,,R,R,R,R,
+MLST.ecoli_achtman_4.1488,562.58674,Escherichia coli strain 150721,2015.0,Spain,Bos taurus,Meat,,,R,R,R,R,S
+MLST.ecoli_achtman_4.533,562.58675,Escherichia coli strain 151885,2015.0,Spain,"Pig, Sus scrofa",Meat,,,R,R,R,R,R
+MLST.ecoli_achtman_4.58,562.58676,Escherichia coli strain 152169,2015.0,Spain,"Pig, Sus scrofa",Meat,,,S,R,R,R,R
+MLST.ecoli_achtman_4.48,562.58688,Escherichia coli strain ZTA15/00170EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,S,R,R,R,S
+ST-10,562.58690,Escherichia coli strain ZTA15/00420EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,S,R,R,R,R
+MLST.ecoli_achtman_4.457,562.58691,Escherichia coli strain ZTA15/00685EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,R,R,R,R,R
+MLST.ecoli_achtman_4.533,562.58692,Escherichia coli strain ZTA15/00380EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,R,R,R,R,R
+MLST.ecoli_achtman_4.75,562.58693,Escherichia coli strain ZTA15/00747EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,S,R,R,R,S
+MLST.ecoli_achtman_4.7491,562.58695,Escherichia coli strain ZTA15/00919EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,R,R,R,R,S
+MLST.ecoli_achtman_4.654,562.58696,Escherichia coli strain ZTA15/00877EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,S,R,R,S,S
+MLST.ecoli_achtman_4.156,562.58699,Escherichia coli strain ZTA15/01045EB1,2015.0,Spain,"Pig, Sus scrofa",Caecum,,,R,R,R,R,S
+,562.62966,Escherichia coli strain G43,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013423585.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63665,Escherichia coli strain H62,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013605085.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63666,Escherichia coli strain H64,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013605095.1,R,R,R,R,S
+MLST.ecoli_achtman_4.405,562.63667,Escherichia coli strain H61,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013605175.1,R,R,R,R,S
+MLST.ecoli_achtman_4.10,562.63668,Escherichia coli strain H48,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013605235.1,S,R,R,R,R
+MLST.Escherichia_coli_2.700,562.63669,Escherichia coli strain H38,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013605335.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.63670,Escherichia coli strain G8,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605415.1,R,R,R,R,R
+MLST.ecoli_achtman_4.2569,562.63672,Escherichia coli strain G4,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605475.1,S,R,R,S,S
+MLST.ecoli_achtman_4.93,562.63673,Escherichia coli strain G45,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605495.1,S,R,R,R,S
+MLST.ecoli_achtman_4.38,562.63674,Escherichia coli strain G3,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605555.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1611,562.63675,Escherichia coli strain G30,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605675.1,S,R,R,S,S
+MLST.ecoli_achtman_4.162,562.63676,Escherichia coli strain G25,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605745.1,S,R,R,R,R
+MLST.ecoli_achtman_4.131,562.63678,Escherichia coli strain G23,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605795.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.63679,Escherichia coli strain G22,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605805.1,R,R,R,R,S
+MLST.ecoli_achtman_4.405,562.63680,Escherichia coli strain G21,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605925.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63681,Escherichia coli strain F7,,Spain,"Human, Homo sapiens",,Spain: A corunna,GCA_013606025.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63682,Escherichia coli strain G16,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013606055.1,R,R,R,R,S
+MLST.ecoli_achtman_4.2569,562.63684,Escherichia coli strain G11,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013606115.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63685,Escherichia coli strain F38,,Spain,"Human, Homo sapiens",,Spain: A corunna,GCA_013606165.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63686,Escherichia coli strain F31,,Spain,"Human, Homo sapiens",,Spain: A corunna,GCA_013606335.1,R,R,R,R,S
+MLST.ecoli_achtman_4.38,562.63688,Escherichia coli strain E30,,Spain,"Human, Homo sapiens",,Spain:Santander,GCA_013606435.1,S,R,S,S,S
+MLST.ecoli_achtman_4.155,562.63689,Escherichia coli strain E4,,Spain,"Human, Homo sapiens",,Spain:Santander,GCA_013606455.1,R,R,R,R,R
+MLST.ecoli_achtman_4.12948,562.63690,Escherichia coli strain D36,,Spain,"Human, Homo sapiens",,Spain:Sevilla,GCA_013606465.1,S,R,R,S,S
+MLST.ecoli_achtman_4.10,562.63691,Escherichia coli strain D15,,Spain,"Human, Homo sapiens",,Spain:Sevilla,GCA_013606605.1,R,R,R,R,S
+MLST.Escherichia_coli_1.602,562.63692,Escherichia coli strain D1,,Spain,"Human, Homo sapiens",,Spain:Sevilla,GCA_013606635.1,R,R,S,R,S
+MLST.ecoli_achtman_4.131,562.63693,Escherichia coli strain C64,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606695.1,R,R,R,R,S
+MLST.ecoli_achtman_4.453,562.63694,Escherichia coli strain C63,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606725.1,R,R,R,R,S
+MLST.ecoli_achtman_4.9126,562.63695,Escherichia coli strain C59,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606735.1,R,R,R,R,R
+MLST.ecoli_achtman_4.624,562.63698,Escherichia coli strain C41,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606935.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63699,Escherichia coli strain C39,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606965.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.63700,Escherichia coli strain C21,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013607135.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63701,Escherichia coli strain C23,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013607045.1,R,R,R,R,S
+MLST.ecoli_achtman_4.23,562.63702,Escherichia coli strain B45,,Spain,"Human, Homo sapiens",,Spain:Madrid,GCA_013607235.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.63703,Escherichia coli strain C18,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013607255.1,R,R,R,R,R
+,562.63704,Escherichia coli strain B51,,Spain,"Human, Homo sapiens",,Spain:Madrid,GCA_013607275.1,R,R,R,R,R
+MLST.ecoli_achtman_4.93,562.63705,Escherichia coli strain A50,,Spain,"Human, Homo sapiens",,Spain:Madrid,GCA_013607365.1,R,R,R,R,S
+MLST.ecoli_achtman_4.10,562.63706,Escherichia coli strain A43,,Spain,"Human, Homo sapiens",,Spain:Madrid,GCA_013607395.1,R,R,R,R,R
+MLST.ecoli_achtman_4.68,562.63707,Escherichia coli strain A3,,Spain,"Human, Homo sapiens",,Spain:Madrid,GCA_013607495.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.63743,Escherichia coli strain H6,,Spain,"Human, Homo sapiens",,Spain: Palma de Mallorca,GCA_013821775.1,R,R,R,R,S
+MLST.ecoli_achtman_4.410,562.64227,Escherichia coli strain G62,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605465.1,R,R,R,R,S
+MLST.ecoli_achtman_4.38,562.64228,Escherichia coli strain G18,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013606075.1,R,R,R,R,S
+MLST.ecoli_achtman_4.38,562.64229,Escherichia coli strain G24,,Spain,"Human, Homo sapiens",,Spain:Valencia,GCA_013605765.1,R,R,R,R,R
+MLST.ecoli_achtman_4.648,562.64230,Escherichia coli strain E7,,Spain,"Human, Homo sapiens",,Spain:Santander,GCA_013606355.1,R,R,R,R,S
+MLST.ecoli_achtman_4.75,562.64231,Escherichia coli strain C56,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606895.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.64232,Escherichia coli strain C48,,Spain,"Human, Homo sapiens",,Spain:Barcelona,GCA_013606925.1,R,R,R,R,S
+,562.112663,Escherichia coli ERR5094867_bin.11_metaWRAP_v1.3_MAG,,Spain,Fish,fish gut metagenome,Spain,GCA_947072485.1,S,S,S,S,S
+MLST.ecoli_achtman_4.642,562.114792,Escherichia coli 4A,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228665.1,S,S,S,S,S
+,562.123954,Escherichia coli C8461,,Spain,Gallus gallus domesticus,feces,Spain,GCA_028883605.1,S,R,R,R,S
+MLST.ecoli_achtman_4.93,562.123955,Escherichia coli C8432,,Spain,Gallus gallus domesticus,feces,Spain,GCA_028883635.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1128,562.123957,Escherichia coli C7577,,Spain,Capreolus capreolus,feces,Spain,GCA_028883655.1,R,R,R,S,S
+MLST.ecoli_achtman_4.131,562.123960,Escherichia coli C4745,,Spain,Gallus gallus domesticus,farm sample,Spain,GCA_028883755.1,S,R,R,R,S
+MLST.ecoli_achtman_4.10,562.123961,Escherichia coli C4747,,Spain,Gallus gallus domesticus,farm sample,Spain,GCA_028883715.1,R,S,S,S,R
+MLST.ecoli_achtman_4.57,562.123963,Escherichia coli C4746,,Spain,Gallus gallus domesticus,chicken meat,Spain,GCA_028883765.1,R,R,R,S,S
+MLST.Escherichia_coli_2.353,562.123965,Escherichia coli C4743,,Spain,Gallus gallus domesticus,farm sample,Spain,GCA_028883795.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.123969,Escherichia coli C999,,Spain,Homo sapiens,fecal sample,Spain,GCA_028883915.1,R,R,R,R,S
+MLST.ecoli_achtman_4.362,562.123972,Escherichia coli C526,,Spain,Homo sapiens,urine sample,Spain,GCA_028883965.1,S,R,R,S,S
+MLST.ecoli_achtman_4.410,562.133269,Escherichia coli 258,,Spain,Homo sapiens,Blood culture,Spain: Madrid,GCA_030709965.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.133270,Escherichia coli 415,,Spain,Homo sapiens,Blood culture,Spain: Madrid,GCA_030709955.1,R,R,R,R,R
+MLST.Escherichia_coli_2.342,562.71742,Escherichia coli strain ZTA15/00702EC,2015.0,Spain,porcine,stool,Spain,GCA_016916495.1,S,S,S,S,S
+MLST.Escherichia_coli_1.2599,562.121914,Escherichia coli L2M7-CTX02,2017.0,Spain,Laying hens,,Spain,GCA_027920845.1,R,S,S,S,R
+"MLST.Escherichia_coli_1.93,MLST.Escherichia_coli_2.83",562.121916,Escherichia coli L1M3-CIP07,2016.0,Spain,Laying hens,,Spain,GCA_027920885.1,R,R,R,R,S
+MLST.Escherichia_coli_2.35,562.78124,Escherichia coli strain 12693,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509565.1,S,S,S,R,S
+"MLST.Escherichia_coli_1.2309,MLST.Escherichia_coli_2.45",562.78130,Escherichia coli strain 5545,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509105.1,R,S,S,S,S
+"MLST.Escherichia_coli_2.4,MLST.Escherichia_coli_1.73",562.121968,Escherichia coli 97/02,1997.0,Spain,Homo sapiens,,Spain: Madrid,GCA_027975925.1,S,S,S,S,S
+"MLST.Escherichia_coli_1.95,MLST.Escherichia_coli_2.1",562.121969,Escherichia coli 06/36,2006.0,Spain,Homo sapiens,,Spain: Madrid,GCA_027975955.1,S,S,S,S,S
+MLST.Escherichia_coli_1.117,562.121785,Escherichia coli L3M1-CTX07,2016.0,Spain,Chicken,day-old chicks,Spain,GCA_027706625.1,S,R,R,R,S
+MLST.Escherichia_coli_1.155,562.121787,Escherichia coli L3M1-CTX09,2016.0,Spain,Chicken,day-old chicks,Spain,GCA_027706665.1,S,R,R,R,S
+MLST.Escherichia_coli_1.155,562.121909,Escherichia coli L2M3-CTX02,2016.0,Spain,Gallus gallus,,Spain,GCA_027920935.1,S,R,R,R,S
+"MLST.Escherichia_coli_2.83,MLST.Escherichia_coli_1.93",562.121917,Escherichia coli L4M4-CTX08,2017.0,Spain,Gallus gallus,,Spain,GCA_027921505.1,R,S,S,R,S
+"MLST.Escherichia_coli_2.83,MLST.Escherichia_coli_1.93",562.121920,Escherichia coli L2M4-CTX10,2016.0,Spain,Gallus gallus,,Spain,GCA_027921495.1,R,R,R,R,S
+MLST.Escherichia_coli_2.524,562.121934,Escherichia coli L4M4-CTX02,2017.0,Spain,Gallus gallus,,Spain,GCA_027941525.1,S,R,R,R,S
+MLST.Escherichia_coli_1.117,562.121935,Escherichia coli L3M4-CTX3E,2017.0,Spain,Gallus gallus,,Spain,GCA_027941575.1,R,R,R,R,S
+MLST.Escherichia_coli_1.10,562.121937,Escherichia coli L4M4-CTX03,2017.0,Spain,Gallus gallus,,Spain,GCA_027941635.1,S,S,S,S,S
+MLST.Escherichia_coli_1.48,562.121786,Escherichia coli L3M2-CTX05,2016.0,Spain,Chicken,Laying hens,Spain,GCA_027706635.1,S,R,R,R,S
+MLST.Escherichia_coli_1.155,562.121788,Escherichia coli L2M4-CTX06,2016.0,Spain,Chicken,Laying hens,Spain,GCA_027706545.1,S,R,R,S,S
+,562.121912,Escherichia coli L1M4-CTX01,2016.0,Spain,Gallus gallus,,Spain,GCA_027920955.1,S,R,R,R,S
+MLST.Escherichia_coli_2.21,562.121913,Escherichia coli L1M8-CTX01,2017.0,Spain,Gallus gallus,,Spain,GCA_027920945.1,S,S,S,S,S
+MLST.Escherichia_coli_2.917,562.28955,Escherichia coli strain IH102878-12a,2017.0,Spain,"Human, Homo sapiens",,Spain: Madrid,GCA_003123335.1,S,S,S,S,S
+MLST.Escherichia_coli_2.524,562.121964,Escherichia coli L2M4-CTX02,2016.0,Spain,Gallus gallus,Laying hens,Spain,GCA_027946815.1,S,R,R,R,S
+MLST.Escherichia_coli_1.4243,562.121908,Escherichia coli L1M3-09,2016.0,Spain,Gallus gallus,,Spain,GCA_027920925.1,S,R,R,R,S
+MLST.Escherichia_coli_1.155,562.121932,Escherichia coli L3M4-CTX01,2017.0,Spain,Gallus gallus,,Spain,GCA_027941515.1,S,R,R,S,S
+MLST.Escherichia_coli_2.524,562.121936,Escherichia coli L4M4-CTX05,2017.0,Spain,Gallus gallus,,Spain,GCA_027941615.1,S,R,R,R,S
+MLST.Escherichia_coli_1.73,562.121971,Escherichia coli 07/01,2007.0,Spain,Homo sapiens,,Spain: Madrid,GCA_027980245.1,S,S,S,R,S
+MLST.Escherichia_coli_1.127,562.121970,Escherichia coli 97/27,1997.0,Spain,Homo sapiens,,Spain: Madrid,GCA_027976095.1,S,S,S,R,S
+MLST.Escherichia_coli_2.262,562.28201,Escherichia coli strain CIT,2014.0,Spain,,Essential oils isolation,Spain,GCA_002899535.1,S,S,S,S,S
+MLST.Escherichia_coli_1.410,562.90163,Escherichia coli 410,2018.0,Spain,Homo sapiens,Hospital Clinic (Barcelona),Spain,GCA_905330145.2,R,R,R,R,R
+"MLST.Escherichia_coli_1.10,MLST.Escherichia_coli_2.478",562.90164,Escherichia coli 10,2018.0,Spain,Homo sapiens,Hospital Universitario Mutua de Terrassa (Terrassa),Spain,GCA_905330215.2,R,R,R,R,S
+"MLST.Escherichia_coli_1.10,MLST.Escherichia_coli_2.478",562.90169,Escherichia coli 10,2018.0,Spain,Homo sapiens,Hospital Universitario Mutua de Terrassa (Terrassa),Spain,GCA_905330245.2,R,R,R,R,R
+"MLST.Escherichia_coli_1.538,MLST.Escherichia_coli_2.221",562.90185,Escherichia coli 538,2018.0,Spain,Homo sapiens,Hospital Universitario Ramon y Cajal (Madrid),Spain,GCA_905330545.2,S,R,S,S,S
+"MLST.Escherichia_coli_1.10,MLST.Escherichia_coli_2.2",562.90189,Escherichia coli 10,2018.0,Spain,Homo sapiens,Hospital Universitario La Princesa (Madrid),Spain,GCA_905330715.2,R,S,S,S,S
+MLST.Escherichia_coli_1.131,562.90093,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital Universitario Gregorio Maranon (Madrid),Spain,GCA_905218875.2,R,S,S,R,S
+"MLST.Escherichia_coli_1.648,MLST.Escherichia_coli_2.599",562.90177,Escherichia coli 648,2018.0,Spain,Homo sapiens,Hospital Universitario Mutua de Terrassa (Terrassa),Spain,GCA_905330275.2,R,R,R,R,S
+MLST.Escherichia_coli_1.602,562.90178,Escherichia coli 602,2018.0,Spain,Homo sapiens,Hospital Universitario La Paz (Madrid),Spain,GCA_905330295.2,R,R,S,R,S
+MLST.Escherichia_coli_1.131,562.90211,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital de Guadalajara (Guadalajara),Spain,GCA_905330995.2,R,R,R,R,S
+"MLST.Escherichia_coli_2.43,MLST.Escherichia_coli_1.131",562.90218,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital de Guadalajara (Guadalajara),Spain,GCA_905331155.2,R,R,R,R,S
+"MLST.Escherichia_coli_1.10,MLST.Escherichia_coli_2.478",562.90220,Escherichia coli 10,2016.0,Spain,Homo sapiens,Hospital de El Escorial (Madrid),Spain,GCA_905331185.2,R,R,S,S,S
+MLST.Escherichia_coli_1.127,562.90234,Escherichia coli 127,2018.0,Spain,Homo sapiens,Hospital Universitari Germans Trias i Pujol (Badalona),Spain,GCA_905332355.1,S,S,S,S,S
+MLST.Escherichia_coli_1.127,562.90235,Escherichia coli 127,2018.0,Spain,Homo sapiens,Hospital Universitario Son de Espases (Palma de Mallorca),Spain,GCA_905332365.1,S,S,S,S,S
+MLST.Escherichia_coli_2.131,562.90236,Escherichia coli 11106,2018.0,Spain,Homo sapiens,Hospital Univeristario de Bellvitge (Barcelona),Spain,GCA_905332385.2,S,R,S,S,S
+"MLST.Escherichia_coli_1.58,MLST.Escherichia_coli_2.24",562.90237,Escherichia coli 58,2018.0,Spain,Homo sapiens,Hospital Universitario Ramon y Cajal (Madrid),Spain,GCA_905332395.2,S,S,S,S,S
+"MLST.Escherichia_coli_1.131,MLST.Escherichia_coli_2.43",562.90202,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital Universitario Central de Asturias (Oviedo),Spain,GCA_905330875.2,R,S,S,R,S
+MLST.Escherichia_coli_1.131,562.90203,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital Universitario Central de Asturias (Oviedo),Spain,GCA_905330895.2,R,R,S,S,S
+MLST.Escherichia_coli_1.68,562.90204,Escherichia coli 68,2018.0,Spain,Homo sapiens,Hospital de Guadalajara (Guadalajara),Spain,GCA_905330955.2,R,R,R,R,R
+"MLST.Escherichia_coli_1.362,MLST.Escherichia_coli_2.46",562.90161,Escherichia coli 362,2018.0,Spain,Homo sapiens,Hospital Universitario La Paz (Madrid),Spain,GCA_905329835.2,S,R,S,S,S
+MLST.Escherichia_coli_1.624,562.90162,Escherichia coli 624,2018.0,Spain,Homo sapiens,Hospital General de Alicante (Alicante),Spain,GCA_905330065.2,R,R,S,S,S
+MLST.Escherichia_coli_1.131,562.90188,Escherichia coli 131,2018.0,Spain,Homo sapiens,Hospital Universitario Ramon y Cajal (Madrid),Spain,GCA_905330655.2,R,R,R,R,S
+,562.24204,Escherichia coli,,Spain,,clinical isolate from a pig,Spain,,S,S,S,R,S
+"MLST.Escherichia_coli_2.479,MLST.Escherichia_coli_1.224",562.146405,Escherichia coli 266.493,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886545.1,S,S,S,R,S
+"MLST.Escherichia_coli_2.48,MLST.Escherichia_coli_1.117",562.146403,Escherichia coli 271.811,2021.0,Spain,Dog,urinary tract infection,Spain,GCA_036886375.1,S,S,S,R,S
+,562.146407,Escherichia coli 258.883,2018.0,Spain,Dog,Clincal,Spain,GCA_036886585.1,S,S,S,R,S
+"MLST.Escherichia_coli_1.23,MLST.Escherichia_coli_2.7",562.90105,Escherichia coli 23,2016.0,Spain,Homo sapiens,Hospital Infanta Leonor (Madrid),Spain,GCA_905219285.2,R,R,S,S,S
+MLST.Escherichia_coli_1.131,562.90106,Escherichia coli 131,2016.0,Spain,Homo sapiens,Hospital Universitario Gregorio Maranon (Madrid),Spain,GCA_905219315.2,R,R,R,R,S
+"MLST.Escherichia_coli_2.355,MLST.Escherichia_coli_1.162",562.90118,Escherichia coli 162,2016.0,Spain,Homo sapiens,Hospital Universitario Gregorio Maranon (Madrid),Spain,GCA_905231995.2,R,S,S,S,S
+"MLST.Escherichia_coli_2.66,MLST.Escherichia_coli_1.5440",562.152570,Escherichia coli X5388,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737545.1,S,S,S,R,S
+,562.152572,Escherichia coli X5107,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737595.1,S,S,S,R,S
+,562.152571,Escherichia coli X5159,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737615.1,S,S,S,R,S
+"MLST.Escherichia_coli_2.88,MLST.Escherichia_coli_1.101",562.152573,Escherichia coli X5757,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737635.1,S,S,S,R,S
+MLST.Escherichia_coli_1.117,562.152575,Escherichia coli X5100,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737655.1,S,S,S,R,S
+MLST.Escherichia_coli_1.117,562.152574,Escherichia coli X5093,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737675.1,S,S,S,R,S
+"MLST.Escherichia_coli_2.17,MLST.Escherichia_coli_1.93",562.152577,Escherichia coli X5723,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737695.1,S,S,S,R,S
+"MLST.Escherichia_coli_1.10,MLST.Escherichia_coli_2.390",562.152578,Escherichia coli X5726,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737715.1,S,S,S,R,S
+MLST.Escherichia_coli_1.48,562.152576,Escherichia coli X5084,2020.0,Spain,Pig,nasal swab,Spain: Zaragoza,GCA_039737735.1,S,S,S,R,S
+MLST.Escherichia_coli_1.1236,562.91404,Escherichia coli 6473,2017.0,Spain,Homo sapiens,urine,Spain,GCA_020169365.1,S,R,R,S,S
+MLST.Escherichia_coli_2.9,562.114795,Escherichia coli 24C01,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228725.1,R,S,S,S,S
+MLST.ecoli_achtman_4.17,562.89909,Escherichia coli EPEC 765e,2019.0,Spain,,pork,Spain,GCA_021504135.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1112,562.89931,Escherichia coli STEC 1053l-2,2020.0,Spain,,pork,Spain,GCA_021504535.1,S,S,S,R,R
+MLST.ecoli_achtman_4.11626,562.91699,Escherichia coli E1110,2020.0,Spain,Bos taurus,pool rectal feces,Spain,GCA_021278385.1,S,S,S,S,S
+MLST.ecoli_achtman_4.141,562.94235,Escherichia coli 99/18,1999.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131065.1,S,S,S,S,S
+MLST.ecoli_achtman_4.127,562.94236,Escherichia coli JPI_EC17127,2016.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131075.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94237,Escherichia coli 02/08,2002.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131085.1,S,S,S,S,S
+MLST.ecoli_achtman_4.135,562.94238,Escherichia coli 07/16,2007.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131095.1,R,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94239,Escherichia coli 10/36,2010.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131165.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94240,Escherichia coli 04/32,2004.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131175.1,S,S,S,S,R
+MLST.ecoli_achtman_4.12,562.94241,Escherichia coli 00/12,2000.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131205.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94242,Escherichia coli 02/22,2002.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131215.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94243,Escherichia coli 07/08,2007.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131225.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94244,Escherichia coli JPI_EC17064,2014.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131265.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94245,Escherichia coli 05/30,2005.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131285.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94246,Escherichia coli JPI_EC17138,2016.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131305.1,S,S,S,S,S
+MLST.ecoli_achtman_4.12,562.94247,Escherichia coli 01/24,2002.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131315.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94248,Escherichia coli 06/37,2006.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131345.1,S,S,S,S,S
+MLST.ecoli_achtman_4.79,562.94249,Escherichia coli 96/20,1996.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131365.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94250,Escherichia coli 12/39,2012.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131385.1,R,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94251,Escherichia coli 02/15,2002.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131405.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94252,Escherichia coli JPI_EC17101,2016.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131425.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94253,Escherichia coli 10/14,2010.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131435.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94254,Escherichia coli 07/33,2007.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131465.1,S,S,S,S,S
+MLST.ecoli_achtman_4.95,562.94255,Escherichia coli JPI_EC17004,2013.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131485.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94256,Escherichia coli 01/06,2001.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131505.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94257,Escherichia coli 97/07,1997.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131555.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94258,Escherichia coli 10/38,2010.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131615.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94259,Escherichia coli 07/27,2007.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131595.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94260,Escherichia coli 05/13,2005.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131665.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94261,Escherichia coli 06/01,2006.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131685.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94262,Escherichia coli 96/06,1996.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131695.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94263,Escherichia coli JPI_EC17081,2015.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131715.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94264,Escherichia coli 10/05,2010.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131825.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94265,Escherichia coli 04/29,2004.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131845.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94266,Escherichia coli 96/07,1996.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131885.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94267,Escherichia coli 97/31,1997.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131905.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94268,Escherichia coli 00/28,2000.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131965.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94269,Escherichia coli 97/06,1997.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022131915.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94270,Escherichia coli 01/04,2001.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022132045.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94271,Escherichia coli JPI_EC17067,2015.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022132055.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94272,Escherichia coli 99/04,1999.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022132075.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.94273,Escherichia coli 02/31,2002.0,Spain,Homo sapiens,,Spain: Madrid,GCA_022132155.1,S,S,S,S,S
+MLST.ecoli_achtman_4.141,562.67249,Escherichia coli strain HD13,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982475.1,S,S,S,S,S
+MLST.ecoli_achtman_4.6998,562.67250,Escherichia coli strain HD12,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982545.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1057,562.67251,Escherichia coli strain HD9,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982555.1,S,S,S,S,S
+MLST.ecoli_achtman_4.127,562.67252,Escherichia coli strain HD11,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982585.1,S,S,S,S,S
+MLST.ecoli_achtman_4.69,562.67253,Escherichia coli strain HD8,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982605.1,S,S,S,S,S
+MLST.ecoli_achtman_4.224,562.67254,Escherichia coli strain HD6,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982615.1,S,S,S,S,R
+MLST.ecoli_achtman_4.404,562.67255,Escherichia coli strain HD5,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982645.1,S,S,S,S,S
+MLST.ecoli_achtman_4.10,562.67256,Escherichia coli strain HD4,2019.0,Spain,"Human, Homo sapiens",stool,Spain,GCA_014982685.1,S,S,S,S,S
+MLST.ecoli_achtman_4.10,562.67651,Escherichia coli strain Ec023,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644135.1,S,R,R,R,S
+MLST.ecoli_achtman_4.10,562.67652,Escherichia coli strain Ec025,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644125.1,R,R,R,R,S
+MLST.ecoli_achtman_4.6217,562.67653,Escherichia coli strain Ec024,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644155.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.67654,Escherichia coli strain Ec022,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644185.1,S,R,R,R,S
+MLST.ecoli_achtman_4.405,562.67655,Escherichia coli strain Ec021,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644195.1,R,R,R,R,R
+MLST.ecoli_achtman_4.648,562.67656,Escherichia coli strain Ec019,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644215.1,R,R,R,R,S
+MLST.ecoli_achtman_4.648,562.67657,Escherichia coli strain Ec018,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644225.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.67658,Escherichia coli strain Ec020,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644255.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.67659,Escherichia coli strain Ec015,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644285.1,R,R,R,R,S
+MLST.ecoli_achtman_4.10,562.67660,Escherichia coli strain Ec012,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644295.1,S,R,R,R,S
+MLST.ecoli_achtman_4.38,562.67661,Escherichia coli strain Ec016,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644305.1,S,R,R,R,S
+MLST.ecoli_achtman_4.90,562.67662,Escherichia coli strain Ec007,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644385.1,R,R,R,R,S
+MLST.ecoli_achtman_4.648,562.67663,Escherichia coli strain Ec011,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644395.1,R,R,R,R,S
+MLST.ecoli_achtman_4.95,562.67664,Escherichia coli strain Ec013,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644365.1,S,R,R,R,R
+MLST.ecoli_achtman_4.665,562.67665,Escherichia coli strain Ec014,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644315.1,S,R,R,R,R
+MLST.ecoli_achtman_4.131,562.67666,Escherichia coli strain Ec008,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644405.1,S,R,R,R,R
+MLST.ecoli_achtman_4.10,562.67667,Escherichia coli strain Ec006,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644465.1,S,R,R,R,S
+MLST.ecoli_achtman_4.69,562.67668,Escherichia coli strain Ec010,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644435.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.67669,Escherichia coli strain Ec004,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644495.1,R,R,R,R,S
+MLST.ecoli_achtman_4.453,562.67670,Escherichia coli strain Ec002,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644505.1,R,R,R,R,S
+MLST.ecoli_achtman_4.3863,562.67671,Escherichia coli strain Ec001,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644565.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.67672,Escherichia coli strain Ec003,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644545.1,S,R,R,R,S
+MLST.ecoli_achtman_4.10,562.67673,Escherichia coli strain Ec005,2015.0,Spain,"Human, Homo sapiens",gut,Spain,GCA_015644485.1,S,R,R,R,S
+MLST.ecoli_achtman_4.410,562.70601,Escherichia coli strain RUT3575,2018.0,Spain,Homo sapiens,Rectal swab of patient hospitalized for an unrelated disease,Spain: Barcelona,GCA_016803855.1,R,R,R,R,R
+MLST.ecoli_achtman_4.73,562.7064,Escherichia coli strain GSK252BU,2011.0,Spain,"Human, Homo sapiens",urine,Spain,GCF_000800675.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.7065,Escherichia coli strain GSK2524,2011.0,Spain,"Human, Homo sapiens",urine from individual 252,Spain,GCF_000807555.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.7066,Escherichia coli strain GSK25213,2011.0,Spain,"Human, Homo sapiens",urine from individual 252,Spain,GCF_000807565.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.7067,Escherichia coli strain GSK2522,2011.0,Spain,"Human, Homo sapiens",urine from individual 252,Spain,GCF_000807575.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.7068,Escherichia coli strain GSK2528,2011.0,Spain,"Human, Homo sapiens",Urine from individual 252,Spain,GCF_000807635.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.7069,Escherichia coli strain GSK252FU,2011.0,Spain,"Human, Homo sapiens",Urine from individual 252,Spain,GCF_000807655.1,S,S,S,S,S
+MLST.ecoli_achtman_4.641,562.71741,Escherichia coli strain ZTA15/00213-1EB1,2015.0,Spain,Bovine,stool,Spain,GCA_016916515.1,R,R,R,R,S
+MLST.ecoli_achtman_4.5359,562.73346,Escherichia coli strain BB1412,2013.0,Spain,,Cardener river water,Barcelona,GCA_902499835.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73347,Escherichia coli strain BB1404,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499875.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73348,Escherichia coli strain BB1406,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499805.1,S,S,S,R,S
+MLST.ecoli_achtman_4.224,562.73349,Escherichia coli strain BB1419,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499815.1,R,R,R,R,S
+MLST.ecoli_achtman_4.607,562.73350,Escherichia coli strain BB1407,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499895.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73351,Escherichia coli strain BB1408,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499885.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73352,Escherichia coli strain BB1400,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499825.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73353,Escherichia coli strain BB1418,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499945.1,R,R,R,R,R
+MLST.ecoli_achtman_4.607,562.73354,Escherichia coli strain BB1403,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499935.1,S,S,S,R,S
+MLST.ecoli_achtman_4.224,562.73355,Escherichia coli strain BB1401,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499905.1,R,S,S,S,R
+MLST.ecoli_achtman_4.1196,562.73356,Escherichia coli strain BB1420,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499785.1,R,R,R,R,R
+MLST.ecoli_achtman_4.607,562.73357,Escherichia coli strain BB1410,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499795.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73358,Escherichia coli strain BB1402,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499915.1,S,S,S,R,S
+MLST.ecoli_achtman_4.224,562.73359,Escherichia coli strain BB1424,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499925.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73360,Escherichia coli strain BB1421,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499845.1,R,R,R,R,R
+MLST.ecoli_achtman_4.5359,562.73361,Escherichia coli strain BB1413,2013.0,Spain,,water,Spain,GCA_902499865.1,S,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73362,Escherichia coli strain BB1409,2013.0,Spain,,water,Spain,GCA_902499855.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73363,Escherichia coli strain BB1428,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499985.1,R,R,R,R,R
+MLST.ecoli_achtman_4.607,562.73364,Escherichia coli strain BB1405,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499975.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73365,Escherichia coli strain BB1422,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499965.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73366,Escherichia coli strain BB1427,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902499995.1,R,R,R,R,R
+MLST.ecoli_achtman_4.399,562.73367,Escherichia coli strain BB1411,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499955.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73368,Escherichia coli strain BB1425,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500005.1,R,R,R,R,R
+MLST.ecoli_achtman_4.615,562.73369,Escherichia coli strain BB1426,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500015.1,R,S,S,S,R
+MLST.ecoli_achtman_4.224,562.73370,Escherichia coli strain BB1439,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500065.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73371,Escherichia coli strain BB1429,2013.0,Spain,,water,Spain,GCA_902500025.1,R,R,R,R,R
+MLST.ecoli_achtman_4.224,562.73372,Escherichia coli strain BB1441,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500035.1,R,R,R,R,S
+MLST.ecoli_achtman_4.224,562.73373,Escherichia coli strain BB1440,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500055.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73374,Escherichia coli strain BB1438,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500045.1,R,R,R,R,R
+MLST.ecoli_achtman_4.224,562.73375,Escherichia coli strain BB1439,2013.0,Spain,,water,Spain,GCA_902500065.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73376,Escherichia coli strain BB1430,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500075.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73377,Escherichia coli strain BB1436,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500085.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73378,Escherichia coli strain BB1431,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500105.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73379,Escherichia coli strain BB1435,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500135.1,R,R,R,R,R
+MLST.ecoli_achtman_4.224,562.73380,Escherichia coli strain BB1444,2013.0,Spain,,Llobregat river sediments,Barcelona,GCA_902500095.1,R,S,S,S,R
+MLST.ecoli_achtman_4.131,562.73381,Escherichia coli strain BB1442,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500125.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73382,Escherichia coli strain BB1433,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500115.1,R,R,R,R,R
+MLST.ecoli_achtman_4.635,562.73383,Escherichia coli strain BB1443,2013.0,Spain,,Llobregat river sediments,Barcelona,GCA_902500165.1,R,S,S,R,S
+MLST.ecoli_achtman_4.5229,562.73384,Escherichia coli strain BB1446,2013.0,Spain,,sediments,Spain,GCA_902500195.1,R,R,R,R,R
+MLST.ecoli_achtman_4.224,562.73385,Escherichia coli strain BB1432,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500145.1,R,R,R,R,S
+MLST.ecoli_achtman_4.1196,562.73386,Escherichia coli strain BB1434,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500155.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73387,Escherichia coli strain BB1437,2013.0,Spain,,Prat waste water treatment plant water,Barcelona,GCA_902500175.1,R,R,R,R,R
+MLST.ecoli_achtman_4.635,562.73388,Escherichia coli strain BB1445,2013.0,Spain,,sediments,Spain,GCA_902500185.1,S,S,S,R,S
+MLST.ecoli_achtman_4.399,562.73389,Escherichia coli strain BB1411,2013.0,Spain,,water,Spain,GCA_902505115.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73390,Escherichia coli strain BB1461,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500205.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73391,Escherichia coli strain BB1421,2013.0,Spain,,water,Spain,GCA_902505175.1,R,R,R,R,R
+MLST.ecoli_achtman_4.5359,562.73392,Escherichia coli strain BB1413,2013.0,Spain,,Cardener river water,Barcelona,GCA_902499865.1,R,S,S,R,S
+MLST.ecoli_achtman_4.607,562.73393,Escherichia coli strain BB1409,2013.0,Spain,,Llobregat river water,Barcelona,GCA_902499855.1,S,S,S,R,S
+MLST.ecoli_achtman_4.5359,562.73394,Escherichia coli strain BB1412,2013.0,Spain,,water,Spain,GCA_902505205.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1196,562.73395,Escherichia coli strain BB1418,2013.0,Spain,,water,Spain,GCA_902505235.1,R,R,R,R,R
+MLST.ecoli_achtman_4.635,562.73396,Escherichia coli strain BB1445,2013.0,Spain,,Llobregat river sediments,Barcelona,GCA_902500185.1,S,S,S,R,S
+MLST.ecoli_achtman_4.5229,562.73397,Escherichia coli strain BB1446,2013.0,Spain,,Llobregat river sediments,Barcelona,GCA_902500195.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1196,562.73398,Escherichia coli strain BB1429,2013.0,Spain,,Gav� waste water treatment plant water,Barcelona,GCA_902500025.1,R,R,R,R,R
+MLST.ecoli_achtman_4.607,562.73399,Escherichia coli strain BB1406,2013.0,Spain,,water,Spain,GCA_902505245.1,S,S,S,R,S
+MLST.ecoli_achtman_4.635,562.73400,Escherichia coli strain BB1443,2013.0,Spain,,sediments,Spain,GCA_902505345.1,S,S,S,R,S
+MLST.ecoli_achtman_4.1431,562.78004,Escherichia coli strain 13825,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019376005.1,R,S,S,S,S
+MLST.ecoli_achtman_4.10,562.78095,Escherichia coli strain 8669,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019477365.1,R,R,R,R,S
+MLST.ecoli_achtman_4.44,562.78101,Escherichia coli strain 13478,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508855.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.78102,Escherichia coli strain 6791,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508905.1,S,S,S,S,S
+MLST.ecoli_achtman_4.58,562.78103,Escherichia coli strain 13153,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508805.1,S,R,R,R,S
+MLST.ecoli_achtman_4.131,562.78104,Escherichia coli strain 13012,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508885.1,R,R,R,R,R
+MLST.ecoli_achtman_4.93,562.78105,Escherichia coli strain 5222,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509195.1,R,R,R,S,R
+MLST.ecoli_achtman_4.44,562.78106,Escherichia coli strain 13816,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508815.1,R,R,R,R,R
+MLST.ecoli_achtman_4.44,562.78107,Escherichia coli strain 13239,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508845.1,R,R,R,R,R
+MLST.ecoli_achtman_4.131,562.78108,Escherichia coli strain 7987,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508925.1,R,R,R,R,S
+MLST.ecoli_achtman_4.405,562.78109,Escherichia coli strain 8255,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509005.1,R,R,R,R,S
+MLST.ecoli_achtman_4.405,562.78110,Escherichia coli strain 12089,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509045.1,R,R,R,R,S
+MLST.ecoli_achtman_4.10,562.78111,Escherichia coli strain 8686,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508785.1,R,R,R,R,S
+MLST.ecoli_achtman_4.88,562.78112,Escherichia coli strain 6935,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509055.1,R,R,R,R,R
+MLST.ecoli_achtman_4.88,562.78113,Escherichia coli strain 7655,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508955.1,R,R,R,R,R
+MLST.ecoli_achtman_4.156,562.78114,Escherichia coli strain 6122,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509305.1,R,R,R,R,S
+MLST.ecoli_achtman_4.3944,562.78115,Escherichia coli strain 6184,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509505.1,R,R,R,R,R
+MLST.ecoli_achtman_4.127,562.78116,Escherichia coli strain 6285,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509355.1,S,S,S,S,S
+MLST.ecoli_achtman_4.453,562.78117,Escherichia coli strain 7434,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509425.1,R,R,R,R,S
+MLST.ecoli_achtman_4.6448,562.78118,Escherichia coli strain 9602,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509585.1,R,R,R,R,S
+MLST.ecoli_achtman_4.226,562.78119,Escherichia coli strain 7637,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509385.1,R,R,R,R,S
+MLST.ecoli_achtman_4.95,562.78120,Escherichia coli strain 12297,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509605.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1284,562.78121,Escherichia coli strain 8248,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509405.1,R,R,R,R,R
+MLST.ecoli_achtman_4.73,562.78122,Escherichia coli strain 12286,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509125.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.78123,Escherichia coli strain 14307,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019508945.1,R,R,R,R,S
+MLST.ecoli_achtman_4.95,562.78125,Escherichia coli strain 6708,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509185.1,S,R,S,R,S
+MLST.ecoli_achtman_4.2003,562.78126,Escherichia coli strain 13974,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509455.1,R,R,R,R,R
+MLST.ecoli_achtman_4.2020,562.78127,Escherichia coli strain 8778,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509545.1,S,S,S,S,S
+MLST.ecoli_achtman_4.117,562.78128,Escherichia coli strain 7259,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509335.1,R,S,S,S,S
+MLST.ecoli_achtman_4.707,562.78129,Escherichia coli strain 9560,2017.0,Spain,Homo sapiens,urine,Spain,GCA_019509435.1,R,R,R,S,S
+MLST.ecoli_achtman_4.533,562.19090,Escherichia coli strain ZTA15/01169-1EB1,2015.0,Spain,,feces,Spain:Lerida,GCA_002250825.1,R,R,R,R,R
+MLST.ecoli_achtman_4.23,562.21525,Escherichia coli strain MOD1-EC6406,1988.0,Spain,Bos taurus,mammary gland,Spain,GCA_002510865.1,S,S,S,S,R
+MLST.ecoli_achtman_4.2230,562.21563,Escherichia coli strain MOD1-EC6289,1987.0,Spain,"Chicken, Gallus gallus",sinus,Spain,GCA_002511645.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1463,562.21696,Escherichia coli strain MOD1-EC6290,1987.0,Spain,"Chicken, Gallus gallus",sinus,Spain,GCA_002514265.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.28123,Escherichia coli strain Ec-HUCA 7,2015.0,Spain,"Human, Homo sapiens",urine,Spain: Oviedo,GCA_002855615.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.28124,Escherichia coli strain Ec-HUCA 5,2015.0,Spain,"Human, Homo sapiens",urine,Spain: Oviedo,GCA_002855635.1,R,R,R,R,S
+MLST.ecoli_achtman_4.83,562.28125,Escherichia coli strain Ec-HUCA 3,2012.0,Spain,"Human, Homo sapiens",urine,Spain: Oviedo,GCA_002855655.1,S,R,S,S,S
+MLST.ecoli_achtman_4.131,562.28126,Escherichia coli strain Ec-HUCA 1,2012.0,Spain,"Human, Homo sapiens",surgical wound,Spain: Oviedo,GCA_002855675.1,S,R,S,S,S
+MLST.ecoli_achtman_4.131,562.28127,Escherichia coli strain Ec-HUCA 6,2015.0,Spain,"Human, Homo sapiens",urine,Spain: Oviedo,GCA_002855695.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.28128,Escherichia coli strain Ec-HUCA 4,2014.0,Spain,"Human, Homo sapiens",surgical wound,Spain: Oviedo,GCA_002855715.1,S,R,S,S,S
+MLST.ecoli_achtman_4.58,562.28129,Escherichia coli strain Ec-HUCA 2,2012.0,Spain,"Human, Homo sapiens",surgical wound,Spain: Oviedo,GCA_002855735.1,S,R,R,R,S
+MLST.ecoli_achtman_4.10,562.28199,Escherichia coli strain CAR,2014.0,Spain,,Essential oils isolation,Spain,GCA_002899495.1,S,S,S,S,S
+MLST.ecoli_achtman_4.10,562.28200,Escherichia coli strain LIM,2014.0,Spain,,Essential oils isolation,Spain,GCA_002899515.1,S,S,S,S,S
+MLST.ecoli_achtman_4.301,562.28956,Escherichia coli strain IH33264-07a,2017.0,Spain,"Human, Homo sapiens",,Spain: Madrid,GCA_003123315.1,S,S,S,S,S
+MLST.ecoli_achtman_4.301,562.28960,Escherichia coli strain IH43632-03a,2017.0,Spain,"Human, Homo sapiens",,Spain: Madrid,GCA_003123235.1,S,S,S,S,S
+MLST.ecoli_achtman_4.301,562.28961,Escherichia coli strain VTB-262,2017.0,Spain,Bos taurus,,Spain: Madrid,GCA_003123215.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.30368,Escherichia coli strain EcSTB_718_S,2014.0,Spain,,laboratory,Spain:Barcelona,GCA_003225915.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.30369,Escherichia coli strain EcN107,2014.0,Spain,,laboratory,Spain:Barcelona,GCA_003226175.1,S,R,R,R,R
+MLST.ecoli_achtman_4.131,562.30370,Escherichia coli strain EcSTB_718_R,2014.0,Spain,,laboratory,Spain:Barcelona,GCA_003226185.1,S,R,R,R,S
+MLST.ecoli_achtman_4.1821,562.45939,Escherichia coli strain VTB-412/MF347i,1995.0,Spain,Bos taurus,feces,Spain:Lugo,GCA_004661695.1,S,S,S,S,S
+MLST.ecoli_achtman_4.56,562.45944,Escherichia coli strain IH9913/07A,2007.0,Spain,"Human, Homo sapiens",feces,Spain:Lugo,GCA_004664265.1,S,S,S,S,S
+MLST.ecoli_achtman_4.56,562.45945,Escherichia coli strain IH39595/07C,2007.0,Spain,"Human, Homo sapiens",feces,Spain:Lugo,GCA_004664315.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1817,562.45947,Escherichia coli strain VTO-16,1997.0,Spain,"Sheep, Ovis aries",feces,Spain:Extremadura,GCA_004664345.1,S,S,S,S,S
+MLST.ecoli_achtman_4.672,562.45948,Escherichia coli strain VTB-288,1995.0,Spain,Bos taurus,feces,Spain:Lugo,GCA_004664355.1,S,S,S,S,S
+MLST.ecoli_achtman_4.744,562.106083,Escherichia coli C289,,Spain,Homo sapiens,Human gut,Spain: Madrid,GCA_023539015.1,R,S,S,S,R
+MLST.ecoli_achtman_4.744,562.106084,Escherichia coli C288,,Spain,Homo sapiens,Human gut,Spain: Madrid,GCA_023539035.1,R,S,S,S,R
+MLST.ecoli_achtman_4.10,562.106307,Escherichia coli C324,,Spain,Homo sapiens,Gut,Spain,GCA_023738855.1,R,R,R,R,S
+MLST.ecoli_achtman_4.6217,562.106308,Escherichia coli C309,,Spain,Homo sapiens,Gut,Spain,GCA_023738865.1,S,R,R,R,S
+MLST.ecoli_achtman_4.10,562.106309,Escherichia coli C021,,Spain,Homo sapiens,Gut,Spain,GCA_023738875.1,S,R,R,R,S
+MLST.ecoli_achtman_4.405,562.107538,Escherichia coli INF_1220,2015.0,Spain,Homo sapiens,abscess,Spain,,R,R,R,R,S
+MLST.ecoli_achtman_4.12,562.107668,Escherichia coli SM_2340,2016.0,Spain,Homo sapiens,abscess,Spain,,S,R,S,S,S
+MLST.ecoli_achtman_4.88,562.107685,Escherichia coli SM_2100,2015.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,R
+MLST.ecoli_achtman_4.59,562.110974,Escherichia coli 6I01-2,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_025600195.1,S,S,S,S,S
+MLST.ecoli_achtman_4.602,562.112664,Escherichia coli SRR13169491_bin.13_metawrap_v1.3_MAG,2015.0,Spain,Mouse,mouse gut metagenome,Spain,GCA_947074455.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.114664,Escherichia coli Ec-HUCA 1,2012.0,Spain,Homo sapiens,surgical wound,Spain: Oviedo,GCA_002855675.1,S,R,S,S,S
+MLST.ecoli_achtman_4.131,562.114665,Escherichia coli Ec-HUCA 7,2015.0,Spain,Homo sapiens,urine,Spain: Oviedo,GCA_002855615.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.114666,Escherichia coli Ec-HUCA 4,2014.0,Spain,Homo sapiens,surgical wound,Spain: Oviedo,GCA_002855715.1,S,R,S,S,S
+MLST.ecoli_achtman_4.83,562.114667,Escherichia coli Ec-HUCA 3,2012.0,Spain,Homo sapiens,urine,Spain: Oviedo,GCA_002855655.1,S,R,S,S,S
+MLST.ecoli_achtman_4.131,562.114668,Escherichia coli Ec-HUCA 6,2015.0,Spain,Homo sapiens,urine,Spain: Oviedo,GCA_002855695.1,R,R,R,R,S
+MLST.ecoli_achtman_4.131,562.114669,Escherichia coli Ec-HUCA 5,2015.0,Spain,Homo sapiens,urine,Spain: Oviedo,GCA_002855635.1,R,R,R,R,S
+MLST.ecoli_achtman_4.58,562.114670,Escherichia coli Ec-HUCA 2,2012.0,Spain,Homo sapiens,surgical wound,Spain: Oviedo,GCA_002855735.1,S,R,R,R,S
+MLST.ecoli_achtman_4.69,562.114781,Escherichia coli 8D,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228445.1,S,S,S,S,R
+MLST.ecoli_achtman_4.5936,562.114782,Escherichia coli 7C08,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228455.1,S,S,S,S,S
+MLST.ecoli_achtman_4.131,562.114783,Escherichia coli 9C01,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228465.1,R,S,S,S,S
+MLST.ecoli_achtman_4.73,562.114786,Escherichia coli 6I10,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228545.1,S,S,S,S,S
+MLST.ecoli_achtman_4.59,562.114787,Escherichia coli 6I01,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228565.1,S,S,S,S,S
+MLST.ecoli_achtman_4.59,562.114788,Escherichia coli 6C03,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228575.1,S,S,S,S,S
+MLST.ecoli_achtman_4.58,562.114789,Escherichia coli 5C08,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228605.1,S,S,S,S,S
+MLST.ecoli_achtman_4.58,562.114790,Escherichia coli 5B_5I01,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228625.1,S,S,S,S,S
+MLST.ecoli_achtman_4.23,562.114791,Escherichia coli 22C05,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228645.1,S,S,S,S,R
+MLST.ecoli_achtman_4.1170,562.114793,Escherichia coli 4I01,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228675.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1170,562.114794,Escherichia coli 4C01,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228685.1,S,S,S,S,S
+MLST.ecoli_achtman_4.448,562.114796,Escherichia coli 1I06,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228745.1,R,S,S,R,R
+MLST.ecoli_achtman_4.1771,562.114797,Escherichia coli 22C02,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228765.1,S,S,S,S,S
+MLST.ecoli_achtman_4.372,562.114800,Escherichia coli 18I08,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026228825.1,S,S,S,S,S
+MLST.ecoli_achtman_4.10,562.114802,Escherichia coli 14C05,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026228855.1,R,S,S,S,S
+MLST.ecoli_achtman_4.569,562.114803,Escherichia coli 16C02,,Spain,Homo sapiens,Colon biopsy,Spain: Palma de Mallorca,GCA_026229555.1,S,S,S,S,S
+MLST.ecoli_achtman_4.69,562.114804,Escherichia coli 10I01,,Spain,Homo sapiens,Ileon biopsy,Spain: Palma de Mallorca,GCA_026229625.1,S,S,S,S,R
+MLST.ecoli_achtman_4.4243,562.121789,Escherichia coli L2M3-CTX03,2016.0,Spain,Chicken,Laying hens,Spain,GCA_027706465.1,S,R,R,R,S
+MLST.ecoli_achtman_4.155,562.121790,Escherichia coli L3M1-CIP10,2016.0,Spain,Chicken,day-old chicks,Spain,GCA_027706565.1,S,R,R,R,S
+MLST.ecoli_achtman_4.937,562.121910,Escherichia coli L1M2-CTX08,2016.0,Spain,Gallus gallus,,Spain,GCA_027920915.1,R,R,R,R,S
+MLST.ecoli_achtman_4.602,562.121911,Escherichia coli L3M1-CTX02,2016.0,Spain,Chicks,,Spain,GCA_027920825.1,S,R,R,R,S
+MLST.ecoli_achtman_4.1716,562.121915,Escherichia coli L3M2-CTX04,2016.0,Spain,Laying hens,,Spain,GCA_027920855.1,S,R,R,R,S
+MLST.ecoli_achtman_4.93,562.121918,Escherichia coli L3M3-CTX05,2017.0,Spain,Gallus gallus,,Spain,GCA_027921485.1,R,R,R,R,S
+MLST.ecoli_achtman_4.93,562.121919,Escherichia coli L2M3-CTX01,2016.0,Spain,Gallus gallus,,Spain,GCA_027921465.1,R,R,R,R,S
+MLST.ecoli_achtman_4.6616,562.121931,Escherichia coli L3M8-CTX03,2018.0,Spain,Gallus gallus,,Spain,GCA_027941555.1,S,R,R,S,S
+MLST.ecoli_achtman_4.48,562.121938,Escherichia coli L2M2-CTX02,2016.0,Spain,Gallus gallus,,Spain,GCA_027941595.1,R,S,S,S,R
+MLST.ecoli_achtman_4.117,562.121963,Escherichia coli L3M2-CTX10,2016.0,Spain,Gallus gallus,Laying hens,Spain,GCA_027946745.1,S,R,R,R,S
+MLST.ecoli_achtman_4.4243,562.121965,Escherichia coli L3M3-CTX01,2017.0,Spain,Gallus gallus,Laying hens,Spain,GCA_027946735.1,S,R,R,R,S
+MLST.ecoli_achtman_4.1158,562.121966,Escherichia coli L2M2-CTX05,2016.0,Spain,Gallus gallus,Laying hens,Spain,GCA_027946795.1,S,R,R,R,S
+MLST.ecoli_achtman_4.1850,562.122995,Escherichia coli L2M4-02,2016.0,Spain,Chicken,Laying hens,Spain,GCA_028649315.1,S,S,S,S,S
+MLST.ecoli_achtman_4.155,562.122996,Escherichia coli L3M6-CIP04,2017.0,Spain,Laying hens,,Spain,GCA_028649515.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1828,562.122997,Escherichia coli L3M1-07,2016.0,Spain,Day-old chicks,,Spain,GCA_028649495.1,S,S,S,S,S
+MLST.ecoli_achtman_4.746,562.123074,Escherichia coli L4M6-06,2018.0,Spain,Laying hens,,Spain,GCA_028764905.1,S,S,S,S,S
+MLST.ecoli_achtman_4.155,562.123946,Escherichia coli L2M4-06,2016.0,Spain,Laying hens,,Spain,GCA_028863865.1,S,S,S,S,S
+MLST.ecoli_achtman_4.10,562.124006,Escherichia coli L3M2-CTX01,2016.0,Spain,Gallus gallus,laying hens,Spain,GCA_028994655.1,S,R,R,R,S
+MLST.ecoli_achtman_4.58,562.124007,Escherichia coli L1M2-COL02,2016.0,Spain,Gallus gallus,laying hens,Spain,GCA_028994675.1,R,S,S,S,S
+MLST.ecoli_achtman_4.170,562.124008,Escherichia coli L1M4-CIP04,2016.0,Spain,Gallus gallus,laying hens,Spain,GCA_028994715.1,S,S,S,S,S
+MLST.ecoli_achtman_4.155,562.124748,Escherichia coli L3M1-01,2016.0,Spain,Day-old chicks,,Spain,GCA_028599335.1,S,S,S,S,R
+MLST.ecoli_achtman_4.46,562.124750,Escherichia coli L2M4-10,2016.0,Spain,Laying hens,,Spain,GCA_028599485.1,S,S,S,S,R
+MLST.ecoli_achtman_4.137,562.126254,Escherichia coli C325,2014.0,Spain,Homo sapiens,Human gut,Spain,GCA_030007975.1,S,R,S,S,S
+MLST.ecoli_achtman_4.752,562.126402,Escherichia coli ERR4836964_bin.21_MetaWRAP_v1.1_MAG,2019.0,Spain,Chicken,chicken gut metagenome,Spain,GCA_946495495.1,S,S,S,S,S
+MLST.ecoli_achtman_4.43,562.126403,Escherichia coli ERR6877465_bin.7_MetaWRAP_v1.1_MAG,2019.0,Spain,Chicken,chicken gut metagenome,Spain,GCA_946573655.1,S,S,S,S,S
+MLST.ecoli_achtman_4.162,562.133218,Escherichia coli X5854,2021.0,Spain,Ciconia ciconia,cloaca from white stork nestling,Spain,GCA_030706905.1,R,R,R,R,S
+MLST.ecoli_achtman_4.38,562.133219,Escherichia coli X5279,2021.0,Spain,Ciconia ciconia,cloaca from white stork nestling,Spain,GCA_030706935.1,S,R,R,S,S
+MLST.ecoli_achtman_4.58,562.133220,Escherichia coli X5229,2021.0,Spain,Ciconia ciconia,cloaca from white stork nestling,Spain,GCA_030706925.1,R,R,R,S,S
+MLST.ecoli_achtman_4.155,562.133304,Escherichia coli X5239,2021.0,Spain,Ciconia ciconia,cloaca from white stork nestling,Spain,GCA_030720645.1,R,R,R,R,S
+MLST.ecoli_achtman_4.88,562.133996,Escherichia coli PT3,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020745.1,S,S,S,S,S
+MLST.ecoli_achtman_4.88,562.133997,Escherichia coli PT4,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020765.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.133998,Escherichia coli AEC-99,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020785.1,S,S,S,S,S
+MLST.ecoli_achtman_4.48,562.133999,Escherichia coli AEC-24,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020825.1,S,S,S,S,S
+MLST.ecoli_achtman_4.48,562.134000,Escherichia coli AEC-15,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020845.1,S,S,S,S,S
+MLST.ecoli_achtman_4.73,562.134001,Escherichia coli AEC-106,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020875.1,S,S,S,S,S
+MLST.ecoli_achtman_4.162,562.134002,Escherichia coli AEC-11,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020865.1,R,S,S,S,S
+MLST.ecoli_achtman_4.162,562.134004,Escherichia coli AEC-51,,Spain,Homo sapiens,blood,Spain: Seville,GCA_031020945.1,R,S,S,S,S
+MLST.ecoli_achtman_4.10,562.140152,Escherichia coli L2M4-03,2016.0,Spain,Laying hens,,Spain,GCA_036631635.1,S,S,S,S,S
+MLST.ecoli_achtman_4.295,562.140153,Escherichia coli L1M3-CIP07,2016.0,Spain,Laying hens,,Spain,GCA_036631515.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1308,562.140154,Escherichia coli L1M4-02,2016.0,Spain,Laying hens,,Spain,GCA_036631765.1,S,S,S,S,S
+MLST.ecoli_achtman_4.2253,562.140155,Escherichia coli L1M1-09,2016.0,Spain,Day-old chicks,,Spain,GCA_036631655.1,S,S,S,S,S
+MLST.ecoli_achtman_4.1485,562.140156,Escherichia coli L1M2-CIP02,2016.0,Spain,Laying hens,,Spain,GCA_036631715.1,R,S,S,S,S
+MLST.ecoli_achtman_4.38,562.140157,Escherichia coli L1M2-10,2016.0,Spain,Laying hens,,Spain,GCA_036631775.1,R,S,S,S,S
+MLST.ecoli_achtman_4.162,562.140158,Escherichia coli L2M2-05,2016.0,Spain,Laying hens,,Spain,GCA_036631895.1,R,S,S,S,S
+MLST.ecoli_achtman_4.602,562.140159,Escherichia coli L2M1-02,2017.0,Spain,Day-old chicks,,Spain,GCA_036631835.1,S,S,S,S,S
+MLST.ecoli_achtman_4.48,562.140160,Escherichia coli L2M7-10,2017.0,Spain,Laying hens,,Spain,GCA_036631935.1,S,S,S,S,S
+MLST.ecoli_achtman_4.2944,562.140161,Escherichia coli L2M6H-1E,2017.0,Spain,Laying hens,eggs,Spain,GCA_036631905.1,S,S,S,S,S
+MLST.ecoli_achtman_4.4243,562.140162,Escherichia coli L3M3-CTX07,2017.0,Spain,Laying hens,,Spain,GCA_036632015.1,S,R,R,R,S
+MLST.ecoli_achtman_4.770,562.140163,Escherichia coli L2M4-08,2016.0,Spain,Laying hens,,Spain,GCA_036631995.1,S,S,S,S,S
+MLST.ecoli_achtman_4.58,562.140164,Escherichia coli L1M1-01,2016.0,Spain,Chicks,,Spain,GCA_036632055.1,R,S,S,S,S
+MLST.ecoli_achtman_4.393,562.146227,Escherichia coli 267.252,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886555.1,S,S,S,R,S
+MLST.ecoli_achtman_4.372,562.146230,Escherichia coli 271.960,2022.0,Spain,Dog,urinary tract infection,Spain,GCA_036886395.1,S,S,S,R,S
+MLST.ecoli_achtman_4.90,562.146231,Escherichia coli 271.758,2020.0,Spain,Dog,urinary tract infection,Spain,GCA_036886355.1,S,S,S,R,S
+MLST.ecoli_achtman_4.58,562.146235,Escherichia coli 271.550,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886345.1,S,S,S,R,S
+MLST.ecoli_achtman_4.6448,562.146375,Escherichia coli 262.947,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886615.1,S,S,S,R,S
+MLST.ecoli_achtman_4.88,562.146406,Escherichia coli 269.901,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886365.1,S,S,S,R,S
+MLST.ecoli_achtman_4.6448,562.146408,Escherichia coli 263.715,2019.0,Spain,Dog,urinary tract infection,Spain,GCA_036886605.1,S,S,S,R,S
+MLST.ecoli_achtman_4.23,562.148202,Escherichia coli L3M2-04,2016.0,Spain,Laying hens,,Spain,GCA_037994605.1,S,S,S,S,S
+MLST.ecoli_achtman_4.167,562.17547,Escherichia coli strain HSP38,2016.0,Spain,"Human, Homo sapiens",bronchoaspirate sample,Spain: Caceres,GCA_002188315.1,R,R,R,R,R
+MLST.Escherichia_coli_1.2064,562.123952,Escherichia coli C10536,,Spain,,pig farm,Spain,GCA_028883575.1,S,S,S,S,S
+MLST.ecoli_achtman_4.453,562.123953,Escherichia coli C10524,,Spain,,pig farm,Spain,GCA_028883595.1,R,R,S,R,R
+MLST.ecoli_achtman_4.162,562.123962,Escherichia coli C1947,,Spain,,farm sample,Spain,GCA_028883785.1,R,R,R,S,S
+MLST.ecoli_achtman_4.359,562.123966,Escherichia coli C1946,,Spain,,farm sample,Spain,GCA_028883855.1,R,R,R,R,S
+MLST.ecoli_achtman_4.359,562.123967,Escherichia coli C1839,,Spain,,farm sample,Spain,GCA_028883865.1,R,R,R,R,S
+MLST.ecoli_achtman_4.10,562.123968,Escherichia coli C1540,,Spain,,farm sample,Spain,GCA_028883885.1,R,R,R,R,R
+MLST.ecoli_achtman_4.1137,562.123970,Escherichia coli C1838,,Spain,,farm sample,Spain,GCA_028883925.1,S,R,R,S,S
+MLST.ecoli_achtman_4.69,562.182028,Escherichia coli MAG4227,2019.0,Spain,Homo sapiens,gut,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.12,562.182030,Escherichia coli MAG4397,2017.0,Spain,Homo sapiens,gut,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.182031,Escherichia coli MAG4282,2017.0,Spain,Homo sapiens,gut,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.182032,Escherichia coli MAG4293,2019.0,Spain,Homo sapiens,gut,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.537,562.182091,Escherichia coli MAG4441,2018.0,Spain,Homo sapiens,gut,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.68,562.182114,Escherichia coli Ecoli142,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.127,562.182376,Escherichia coli Ecoli90,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.410,562.182377,Escherichia coli Ecoli156,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.10,562.182378,Escherichia coli Ecoli160,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.93,562.182379,Escherichia coli Ecoli8,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.69,562.182380,Escherichia coli Ecoli139,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.182381,Escherichia coli Ecoli112,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.23,562.182382,Escherichia coli Ecoli145,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.12,562.182383,Escherichia coli Ecoli168,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.68,562.182384,Escherichia coli Ecoli26,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.-,562.182385,Escherichia coli Ecoli140,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.429,562.182386,Escherichia coli Ecoli167,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.429,562.182387,Escherichia coli Ecoli164,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.5026,562.182388,Escherichia coli Ecoli64,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.68,562.182389,Escherichia coli Ecoli126,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.182390,Escherichia coli Ecoli18,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,S,
+MLST.ecoli_achtman_4.48,562.182391,Escherichia coli Ecoli17,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,R,S,S,R,
+MLST.ecoli_achtman_4.548,562.182392,Escherichia coli Ecoli149,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.68,562.182393,Escherichia coli Ecoli14,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.1136,562.182394,Escherichia coli Ecoli57,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.182395,Escherichia coli Ecoli44,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.625,562.182396,Escherichia coli Ecoli5,2017.0,Spain,Homo sapiens,Hospital outpatients,Spain: Seville,,S,S,S,S,
+MLST.ecoli_achtman_4.117,562.183232,Escherichia coli X3078_M12,2022.0,Spain,,food sample,"Spain: Logroo, La Rioja",,S,R,R,R,
+MLST.ecoli_achtman_4.223,562.183233,Escherichia coli X3081_M40,2022.0,Spain,,food sample,"Spain: Logroo, La Rioja",,S,R,R,S,
+MLST.ecoli_achtman_4.10,562.183234,Escherichia coli X3274_M30,2022.0,Spain,,food sample,"Spain: Logroo, La Rioja",,R,R,R,S,
+MLST.ecoli_achtman_4.752,562.183235,Escherichia coli X3561_M46,2021.0,Spain,,food sample,"Spain: Logroo, La Rioja",,S,S,S,S,
+MLST.ecoli_achtman_4.117,562.183236,Escherichia coli X3556_M45,2021.0,Spain,,food sample,"Spain: Logroo, La Rioja",,S,R,R,R,
+MLST.ecoli_achtman_4.1140,562.183237,Escherichia coli X3560_M48,2021.0,Spain,,food sample,"Spain: Logroo, La Rioja",,R,R,R,R,
+MLST.ecoli_achtman_4.409,562.184044,Escherichia coli 1197488,2024.0,Spain,Homo sapiens,RECTAL SWAB,"Spain: Aragon, Zaragoza",,S,R,S,S,
+MLST.ecoli_achtman_4.602,562.184045,Escherichia coli 1233581,2024.0,Spain,Homo sapiens,urine,"Spain: Aragon, Zaragoza",,S,R,R,R,
+MLST.ecoli_achtman_4.38,562.184046,Escherichia coli 1242016,2024.0,Spain,Homo sapiens,RECTAL SWAB,"Spain: Aragon, Zaragoza",,R,R,R,R,
+MLST.ecoli_achtman_4.361,562.184047,Escherichia coli 1151567,2024.0,Spain,Homo sapiens,RECTAL SWAB,"Spain: Aragon, Zaragoza",,R,R,R,S,
+MLST.ecoli_achtman_4.131,562.184048,Escherichia coli 1242191,2024.0,Spain,Homo sapiens,RECTAL SWAB,"Spain: Aragon, Zaragoza",,R,R,R,R,
+MLST.ecoli_achtman_4.154,562.184408,Escherichia coli GTI-3F2,2020.0,Spain,,gastrointestinal tract,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.93,562.184409,Escherichia coli GTII-1F1,2022.0,Spain,,gastrointestinal tract,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.162,562.184410,Escherichia coli GTII-7C5,2022.0,Spain,,gastrointestinal tract,Spain: Madrid,,R,S,S,S,
+MLST.ecoli_achtman_4.101,562.184411,Escherichia coli WS-3G2,2021.0,Spain,,Water samples,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.117,562.184412,Escherichia coli WS-3A4,2021.0,Spain,,Water samples,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.57,562.184413,Escherichia coli WS-8H12,2021.0,Spain,,Water samples,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.93,562.184414,Escherichia coli GTII-3D4,2022.0,Spain,,gastrointestinal tract,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.184415,Escherichia coli GTI-2H6,2020.0,Spain,,gastrointestinal tract,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.362,562.184416,Escherichia coli WS-3D4,2021.0,Spain,,Water samples,Spain: Madrid,,S,S,S,S,
+MLST.ecoli_achtman_4.48,562.184417,Escherichia coli WS-5B7,2021.0,Spain,,Water samples,Spain: Madrid,,R,S,S,S,
+MLST.ecoli_achtman_4.453,562.186187,Escherichia coli 360167,,Spain,Homo sapiens,,Spain: Granada,,S,R,S,S,
+MLST.ecoli_achtman_4.10,562.186676,Escherichia coli X9910,2021.0,Spain,Homo sapiens,urine,Spain,,S,R,R,R,
+MLST.ecoli_achtman_4.131,562.186677,Escherichia coli X9912,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.12,562.186678,Escherichia coli X9913,2021.0,Spain,Homo sapiens,urine,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.131,562.186679,Escherichia coli X9897,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186680,Escherichia coli X9894,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.44,562.186681,Escherichia coli X9895,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.354,562.186682,Escherichia coli X9891,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186683,Escherichia coli X9889,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186684,Escherichia coli X9887,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186685,Escherichia coli X9886,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186687,Escherichia coli X9881,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186688,Escherichia coli X9880,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.354,562.186689,Escherichia coli X9878,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186690,Escherichia coli X9879,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186691,Escherichia coli X9865,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186692,Escherichia coli X9866,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186693,Escherichia coli X9862,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186694,Escherichia coli X9867,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186695,Escherichia coli X9861,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.58,562.186696,Escherichia coli X9860,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186697,Escherichia coli X9853,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186698,Escherichia coli A147,2021.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186699,Escherichia coli A141,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.1193,562.186700,Escherichia coli A140,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,S,R,
+MLST.ecoli_achtman_4.131,562.186701,Escherichia coli A136,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186702,Escherichia coli A138,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186703,Escherichia coli A135,2020.0,Spain,Homo sapiens,urine,Spain,,S,R,R,R,
+MLST.ecoli_achtman_4.131,562.186704,Escherichia coli A134,2020.0,Spain,Homo sapiens,wound,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186705,Escherichia coli A133,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186706,Escherichia coli A132,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.44,562.186707,Escherichia coli A129,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186708,Escherichia coli A123,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186709,Escherichia coli A121,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.6756,562.186710,Escherichia coli A1197,2024.0,Spain,Homo sapiens,tissue biopsy,Spain,,R,S,S,R,
+MLST.ecoli_achtman_4.1193,562.186711,Escherichia coli A120,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186712,Escherichia coli A119,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186713,Escherichia coli A114,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186714,Escherichia coli A118,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186715,Escherichia coli A115,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.12,562.186716,Escherichia coli A112,2020.0,Spain,Homo sapiens,urine,Spain,,S,S,S,R,
+MLST.ecoli_achtman_4.131,562.186717,Escherichia coli A110,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.131,562.186718,Escherichia coli A107,2020.0,Spain,Homo sapiens,urine,Spain,,R,R,R,R,
+MLST.ecoli_achtman_4.-,562.190704,Escherichia coli SRR24315741_bin_25438,,Spain,,human gut metagenome,Spain,,S,S,S,S,
+MLST.-.-,562.190705,Escherichia coli SRR24315779_bin_41693,,Spain,,human gut metagenome,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.190706,Escherichia coli SRR24315748_bin_19189,,Spain,,human gut metagenome,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.-,562.190707,Escherichia coli SRR24315794_bin_34920,,Spain,,human gut metagenome,Spain,,S,S,S,R,
+MLST.senterica_achtman_2.-,562.190708,Escherichia coli SRR24315776_bin_243,,Spain,,human gut metagenome,Spain,,S,S,S,S,
+MLST.ecoli_achtman_4.720,562.190710,Escherichia coli SRR24315764_bin_69,,Spain,,human gut metagenome,Spain,,S,S,S,S,
