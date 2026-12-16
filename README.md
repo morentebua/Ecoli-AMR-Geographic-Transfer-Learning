@@ -25,12 +25,12 @@ Traditional phenotypic antimicrobial susceptibility testing (AST) requires 24 to
 
 However, machine learning models trained on genomic cohorts from a single healthcare system frequently fail to generalize across geographic borders due to **epidemiological domain shift**:
 * **Clonal Population Structure:** Regional expansion of specific high-risk lineages (e.g., *E. coli* ST131 subclades *H*30R/*H*30Rx, ST1193, ST410, or ST38) creates spurious correlations between neutral accessory genes and resistance phenotypes that break down when clonal frequencies shift in another country.
-* **Mobile Genetic Elements & Allelic Drift:** Resistance determinants (such as extended-spectrum $\beta$-lactamases like *bla*CTX-M-15, *bla*CTX-M-14, or *bla*SHV-12) reside on diverse regional plasmid backbones (IncF, IncI1, IncN) and accumulate point mutations that alter sequence homology.
+* **Mobile Genetic Elements & Allelic Drift:** Resistance determinants (such as extended-spectrum β-lactamases like *bla*CTX-M-15, *bla*CTX-M-14, or *bla*SHV-12) reside on diverse regional plasmid backbones (IncF, IncI1, IncN) and accumulate point mutations that alter sequence homology.
 * **Prevalence & Prior Shift:** Differences in national antimicrobial stewardship and baseline resistance prevalence alter posterior probability calibration, rendering standard `0.50` classification cutoffs clinically unsafe.
 
 In clinical microbiology, error asymmetry is paramount:
-* **Very Major Error (VME — False Negative):** Predicting a resistant pathogen as susceptible ($\hat{y}=0 \mid y=1$). This is the most dangerous failure mode, risking administration of an inactive antibiotic and clinical treatment failure. Clinical microbiology standards (ISO 20776-2 / FDA) typically target $\text{VME} \le 1.5\%\text{--}5.0\%$.
-* **Major Error (ME — False Positive):** Predicting a susceptible pathogen as resistant ($\hat{y}=1 \mid y=0$), which leads to unnecessary escalation toward last-line agents (e.g., carbapenems).
+* **Very Major Error (VME — False Negative):** Predicting a resistant pathogen as susceptible (`ŷ = 0 | y = 1`). This is the most dangerous failure mode, risking administration of an inactive antibiotic and clinical treatment failure. Clinical microbiology standards (ISO 20776-2 / FDA) typically target `VME ≤ 1.5%–5.0%`.
+* **Major Error (ME — False Positive):** Predicting a susceptible pathogen as resistant (`ŷ = 1 | y = 0`), which leads to unnecessary escalation toward last-line agents (e.g., carbapenems).
 
 ---
 
@@ -50,11 +50,13 @@ In clinical microbiology, error asymmetry is paramount:
 * **Clonal Diversity:** The 540 Spanish isolates span **184 distinct MLST Sequence Types (STs)**, capturing authentic hospital clonal heterogeneity.
 * **Alignment-Free Canonical *k*-mer Pan-Genome Mapping (`Notebooks/06_descargar_y_mapear_espana_540.py`):**
   To project raw external Spanish FASTA assemblies onto the exact 10,541-dimensional feature space expected by the UK neural network without re-running computationally prohibitive *de novo* pan-genome clustering:
-  1. Reference nucleotide sequences (`10,506` available reference pan-genome loci) were decomposed into canonical 17-mers ($k = 17$, taking $\min(\text{kmer}, \text{revcomp}(\text{kmer}))$ to ensure strand invariance).
+  1. Reference nucleotide sequences (`10,506` available reference pan-genome loci) were decomposed into canonical 17-mers (`k = 17`, taking `min(kmer, revcomp(kmer))` to ensure strand invariance).
   2. Each Spanish draft assembly was scanned across all contigs on both strands, extracting its canonical 17-mer set.
-  3. For each reference gene $g$, *k*-mer coverage was computed as:
-     $$\text{Coverage}(g) = \frac{\vert{}K_{17}(g) \cap K_{17}(\text{isolate})\vert{}}{\vert{}K_{17}(g)\vert{}}$$
-  4. A gene was called present ($x_g = 1$) if $\text{Coverage}(g) \ge 0.35$ (**35% *k*-mer coverage threshold**), accommodating regional point mutations, short indels, and contig fragmentation while rejecting spurious short-motif matches.
+  3. For each reference gene *g*, *k*-mer coverage was computed as:
+     ```text
+     Coverage(g) = |K_17(g) ∩ K_17(isolate)| / |K_17(g)|
+     ```
+  4. A gene was called present (`x_g = 1`) if `Coverage(g) ≥ 0.35` (**35% *k*-mer coverage threshold**), accommodating regional point mutations, short indels, and contig fragmentation while rejecting spurious short-motif matches.
 
 ---
 
@@ -85,9 +87,11 @@ Input Genomic Vector x ∈ {0, 1}^10541
 ```
 
 ### Multi-Task Masked & Class-Weighted Loss Function
-Because clinical AST panels occasionally lack susceptibility testing for individual drugs (notably Gentamicin, available in `157/210` test isolates), training masks missing labels ($m_{i,j} \in \{0, 1\}$) and applies positive class weighting ($w_j = \sqrt{N_{\text{neg}, j} / N_{\text{pos}, j}}$) to penalize false negatives on underrepresented resistant phenotypes:
+Because clinical AST panels occasionally lack susceptibility testing for individual drugs (notably Gentamicin, available in `157/210` test isolates), training masks missing labels (`m_{i,j} ∈ {0, 1}`) and applies positive class weighting (`w_j = √(N_neg,j / N_pos,j)`) to penalize false negatives on underrepresented resistant phenotypes:
 
-$$\mathcal{L}(\theta) = \frac{1}{\sum_{i,j} m_{i,j}} \sum_{i=1}^{B} \sum_{j=1}^{5} m_{i,j} \left[ -w_j \, y_{i,j} \log \sigma(z_{i,j}) - (1 - y_{i,j}) \log (1 - \sigma(z_{i,j})) \right]$$
+```text
+L(θ) = (1 / ∑ m_{i,j}) · ∑_{i=1..B} ∑_{j=1..5} m_{i,j} · [ -w_j · y_{i,j} · log(σ(z_{i,j})) - (1 - y_{i,j}) · log(1 - σ(z_{i,j})) ]
+```
 
 ---
 
@@ -103,11 +107,13 @@ Standard random splitting in bacterial genomics leaks clonal relatives across tr
 
 ### 4.2 Two-Stage Clinical Adaptation
 1. **Weighted Transfer Learning (Fine-Tuning):** Starting from the pretrained UK weights (`modelos/modelo_antibiograma_5ab.pth`), lower feature extraction layers were frozen while upper representation and classification layers were fine-tuned on the Spanish Sub-Train set using Adam (`lr=1e-4`, `weight_decay=1e-4`, `drop_last=True` to stabilize `BatchNorm1d`).
-2. **Clinical Decision Threshold Calibration ($\tau_j^*$):** For each antibiotic $j$, predicted probabilities on the held-out **Validation set (`n = 86`)** were swept across $\tau \in [0.05, 0.95]$ to select the highest threshold satisfying the clinical safety target ($\text{VME}_{\text{val}} \le 5\%$, or minimum achievable VME), yielding calibrated thresholds:
-   $$\tau^* = \{\text{CIP}: 0.44,\; \text{CTX}: 0.17,\; \text{CTZ}: 0.68,\; \text{CXM}: 0.07,\; \text{GEN}: 0.37\}$$
+2. **Clinical Decision Threshold Calibration (`τ_j*`):** For each antibiotic *j*, predicted probabilities on the held-out **Validation set (`n = 86`)** were swept across `τ ∈ [0.05, 0.95]` to select the highest threshold satisfying the clinical safety target (`VME_val ≤ 5%`, or minimum achievable VME), yielding calibrated thresholds:
+   ```text
+   τ* = { CIP: 0.44, CTX: 0.17, CTZ: 0.68, CXM: 0.07, GEN: 0.37 }
+   ```
 
 ### 4.3 Cluster Bootstrap Statistical Inference
-Because isolates within the same Sequence Type are phylogenetically correlated, standard i.i.d. confidence intervals underestimate variance. All test metrics and paired differences ($\Delta\text{VME} = \text{VME}_{\text{adapted}} - \text{VME}_{\text{zero-shot}}$) were evaluated using **2,000 cluster bootstrap resamples** over the `74` test STs (`amr_utils.py`).
+Because isolates within the same Sequence Type are phylogenetically correlated, standard i.i.d. confidence intervals underestimate variance. All test metrics and paired differences (`ΔVME = VME_adapted − VME_zero-shot`) were evaluated using **2,000 cluster bootstrap resamples** over the `74` test STs (`amr_utils.py`).
 
 ---
 
@@ -117,7 +123,7 @@ Evaluated strictly once on the independent Spanish test set (**`N = 210` isolate
 
 ### Table A & B: UK Zero-Shot Baseline vs. Spain Weighted Fine-Tuning + Threshold Calibration
 
-| Antibiotic | $N_{\text{eval}}$ ($N_R$) | Evaluation Mode | Decision Threshold | ROC-AUC (95% CI) | Accuracy (%) | Very Major Error / VME (95% CI) | Major Error / ME (95% CI) |
+| Antibiotic | N_eval (N_R) | Evaluation Mode | Decision Threshold | ROC-AUC (95% CI) | Accuracy (%) | Very Major Error / VME (95% CI) | Major Error / ME (95% CI) |
 | :--- | :---: | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Ciprofloxacin (CIP)** | 210 (111) | UK Zero-Shot | 0.50 | 0.938 [0.800–0.974] | 86.2 | 21.6% [8.5–62.1] | 5.1% [0.9–12.2] |
 | **Ciprofloxacin (CIP)** | 210 (111) | **Spain FT + Calibrated** | **0.44** | **0.922 [0.769–0.967]** | **79.0** | **11.7% [4.0–40.9]** | 31.3% [15.4–47.2] |
@@ -130,9 +136,9 @@ Evaluated strictly once on the independent Spanish test set (**`N = 210` isolate
 | **Gentamicin (GEN)** | 157 (31) | UK Zero-Shot | 0.50 | 0.821 [0.749–0.925] | 81.5 | 71.0% [57.5–90.0] | 5.6% [1.0–10.2] |
 | **Gentamicin (GEN)** | 157 (31) | **Spain FT + Calibrated** | **0.37** | **0.780 [0.679–0.878]** | **79.0** | **64.5% [35.0–83.3]** | 10.3% [3.6–22.1] |
 
-### Table C: Paired VME Reduction ($\Delta\text{VME} = \text{VME}_{\text{adapted}} - \text{VME}_{\text{zero-shot}}$, 2,000 ST Cluster Bootstrap)
+### Table C: Paired VME Reduction (ΔVME = VME_adapted − VME_zero-shot, 2,000 ST Cluster Bootstrap)
 
-| Antibiotic | VME UK Zero-Shot (%) | VME Spain Adapted (%) | $\Delta\text{VME}$ (%) | $\Delta\text{VME}$ 95% CI | Statistically Significant ($\text{CI} < 0$) |
+| Antibiotic | VME UK Zero-Shot (%) | VME Spain Adapted (%) | ΔVME (%) | ΔVME 95% CI | Statistically Significant (CI < 0) |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **Ciprofloxacin (CIP)** | 21.6 | 11.7 | **-9.9** | [-34.1, -2.4] | **Yes** |
 | **Cefotaxime (CTX)** | 53.2 | 2.8 | **-50.4** | [-86.1, -36.1] | **Yes** |
@@ -153,16 +159,16 @@ Evaluated strictly once on the independent Spanish test set (**`N = 210` isolate
 ## 6. Clinical Interpretation, Trade-Offs & Methodological Limitations
 
 1. **Decoupling Discrimination (ROC-AUC) from Clinical Safety (Threshold Calibration):**
-   In Zero-Shot deployment, the UK model preserved high ranking discrimination on unseen Spanish lineages ($\text{ROC-AUC} = 0.805\text{--}0.938$), yet its default `0.50` probability cutoff missed **21.6% to 71.0%** of resistant infections. This proves that geographic domain shift manifests primarily as **probability miscalibration** rather than complete loss of genetic signal.
+   In Zero-Shot deployment, the UK model preserved high ranking discrimination on unseen Spanish lineages (ROC-AUC = `0.805–0.938`), yet its default `0.50` probability cutoff missed **21.6% to 71.0%** of resistant infections. This proves that geographic domain shift manifests primarily as **probability miscalibration** rather than complete loss of genetic signal.
 2. **Statistically Significant Reduction of False Negatives in 4/5 Antibiotics:**
-   Paired ST cluster bootstrapping demonstrates statistically significant VME reductions ($\text{95\% CI} < 0$) for **Cefotaxime (`-50.4%`, down to `2.8%`)**, **Cefuroxime (`-42.1%`, down to `0.0%`)**, **Ceftazidime (`-17.3%`)**, and **Ciprofloxacin (`-9.9%`)**.
+   Paired ST cluster bootstrapping demonstrates statistically significant VME reductions (95% CI < 0) for **Cefotaxime (`-50.4%`, down to `2.8%`)**, **Cefuroxime (`-42.1%`, down to `0.0%`)**, **Ceftazidime (`-17.3%`)**, and **Ciprofloxacin (`-9.9%`)**.
 3. **Sensitivity vs. Specificity Trade-Off (*Rule-Out* Triage Prototype):**
    Suppressing VME via lower probability cutoffs (`0.07–0.44`) substantially elevates Major Errors (false positives: `31.3%` on `CIP`, `59.4%` on `CTX`, `72.7%` on `CXM`). In a clinical setting, acting autonomously on high false-positive rates would drive excessive carbapenem use. Thus, this model is designed strictly as an early *in silico* **rule-out screening aid** pending gold-standard phenotypic confirmation.
 4. **Finite Validation Size & Aminoglycoside Resistance Mechanisms:**
    * Enforcing strict ST grouping allocates whole clonal clusters to validation (`n = 86`, `22 STs`), introducing finite-sample variance during threshold selection (e.g., `CTZ` calibrated to `0.68` on validation, yielding `26.0%` VME on test). Cross-validated threshold calibration across the entire development split (`n = 330`, `110 STs`) is a natural next step.
-   * **Gentamicin (`GEN`)** showed a non-significant $\Delta\text{VME}$ (`-6.5%`, 95% CI `[-40.0%, +15.4%]`), driven by limited resistant training/validation counts (`41` and `12` isolates) and the biological architecture of aminoglycoside resistance—which frequently depends on specific point mutations or compact mobile modifying enzyme cassettes (*aac(3)*, *ant(2'')*, *aph(3')*) poorly resolved by coarse accessory gene presence/absence alone.
+   * **Gentamicin (`GEN`)** showed a non-significant ΔVME (`-6.5%`, 95% CI `[-40.0%, +15.4%]`), driven by limited resistant training/validation counts (`41` and `12` isolates) and the biological architecture of aminoglycoside resistance—which frequently depends on specific point mutations or compact mobile modifying enzyme cassettes (*aac(3)*, *ant(2'')*, *aph(3')*) poorly resolved by coarse accessory gene presence/absence alone.
 5. **Cross-Method Feature Alignment:**
-   Projecting external FASTA assemblies via 17-mer coverage ($\ge 35\%$) onto UK Roary pan-genome clusters introduces potential representation shift relative to Roary's paralog-aware clustering. Benchmarking *k*-mer concordance directly on UK assemblies and integrating targeted AMR databases (**CARD / ResFinder**) alongside core-genome SNPs (*gyrA*, *parC*, *ampC* promoter) will further strengthen cross-cohort robustness.
+   Projecting external FASTA assemblies via 17-mer coverage (`≥ 35%`) onto UK Roary pan-genome clusters introduces potential representation shift relative to Roary's paralog-aware clustering. Benchmarking *k*-mer concordance directly on UK assemblies and integrating targeted AMR databases (**CARD / ResFinder**) alongside core-genome SNPs (*gyrA*, *parC*, *ampC* promoter) will further strengthen cross-cohort robustness.
 
 ---
 
